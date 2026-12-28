@@ -90,18 +90,39 @@ p{margin:9px 0;color:#4b5868}
 @media(max-width:900px){.top-inner{align-items:flex-start}.menu{max-width:54%;}.hero-art{right:8%;width:125px;opacity:.12}}
 @media(max-width:700px){.top-inner{padding:10px 15px;display:block}.brand{min-width:0}.logo{width:49px;height:49px}.menu{max-width:none;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;margin-top:9px;padding-bottom:3px}.menu a{font-size:11px}.wrap{padding:18px 14px 45px}.hero{padding:34px 24px}.hero:after{right:0;width:4px}.hero-art{display:none}.grid,.subgrid,.tools,.safety{grid-template-columns:1fr}.chapter{padding:19px}.section-head{margin-top:28px}.section-head h2{font-size:20px}}
 @media print{body{background:#fff;color:#111}.topbar,.backtop{display:none}.wrap{max-width:none;padding:0}.hero,.chapter,.info-card,.type-card,.tool,.step,.safety div{background:#fff;color:#111;box-shadow:none;border:1px solid #bbb;break-inside:avoid}.hero p,p,.info-card p,.type-card p,.tool p,.step ul,.safety div{color:#333}.tag{color:#333;border-color:#aaa}.chapter{margin-top:12px}.hero{padding:24px}h1,h2,h3{color:#111}}
+
+/* Animasi halaman dan tema */
+:root{color-scheme:light;--transition:background-color .28s ease,color .28s ease,border-color .28s ease}
+body,.topbar,.chapter,.info-card,.type-card,.tool,.step,.safety div,.list li,.figure,.note{transition:var(--transition)}
+.chapter,.hero,.section-head{animation:rise-in .7s both}
+.chapter{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease,var(--transition)}
+.chapter.is-visible{opacity:1;transform:translateY(0)}
+.hero{animation:hero-in .8s cubic-bezier(.2,.7,.2,1) both}
+.info-card,.type-card,.tool,.step,.safety div{transition:transform .25s ease,box-shadow .25s ease,var(--transition)}
+.info-card:hover,.type-card:hover,.tool:hover,.step:hover,.safety div:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(19,42,73,.11)}
+@keyframes rise-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-in{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+#page-loader{position:fixed;inset:0;z-index:9999;background:var(--navy-deep);display:grid;place-items:center;color:#fff;transition:opacity .35s ease,visibility .35s ease}
+#page-loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.loader-content{text-align:center;font-size:12px;letter-spacing:1.5px;font-weight:700}
+.loader-ring{width:42px;height:42px;margin:0 auto 15px;border:3px solid rgba(255,255,255,.2);border-top-color:var(--orange);border-radius:50%;animation:spin .75s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 
 </head>
 <body>
+<div id="page-loader" role="status" aria-label="Memuat halaman">
+  <div class="loader-content"><div class="loader-ring"></div>MENYIAPKAN MATERI...</div>
+</div>
 <header class="topbar">
   <div class="top-inner">
-    <a class="brand" href="#beranda" aria-label="Marva Global Telekomunikasi - Beranda">
+    <a class="brand" href="https://pembahasan-maintenance-odp.vercel.app/#beranda" aria-label="Marva Global Telekomunikasi - Beranda">
       <img class="logo" src="data:image/webp;base64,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" alt="Logo Marva Global Telekomunikasi">
       <span><span class="brand-name">MARVA GLOBAL<br>TELEKOMUNIKASI</span><div class="top-label">Jaringan Fiber Optik &amp; Layanan Telekomunikasi</div></span>
     </a>
     <nav class="menu" aria-label="Navigasi materi">
-      <a href="#pengertian">Pengertian</a><a href="#fungsi">Fungsi</a><a href="#maintenance">Maintenance</a><a href="#jenis">Jenis</a><a href="#alat">Alat</a><a href="#prosedur">Prosedur</a><a href="#keselamatan">K3</a>
+      <a href="https://pembahasan-maintenance-odp.vercel.app/#pengertian">Pengertian</a><a href="https://pembahasan-maintenance-odp.vercel.app/#fungsi">Fungsi</a><a href="https://pembahasan-maintenance-odp.vercel.app/#maintenance">Maintenance</a><a href="https://pembahasan-maintenance-odp.vercel.app/#jenis">Jenis</a><a href="https://pembahasan-maintenance-odp.vercel.app/#alat">Alat</a><a href="https://pembahasan-maintenance-odp.vercel.app/#prosedur">Prosedur</a><a href="https://pembahasan-maintenance-odp.vercel.app/#keselamatan">K3</a>
     </nav>
   </div>
 </header>
@@ -216,6 +237,30 @@ p{margin:9px 0;color:#4b5868}
   </section>
   <footer class="footer">MARVA GLOBAL TELEKOMUNIKASI · Materi Maintenance ODP · Jaringan Fiber Optik / FTTH</footer>
 </main>
-<a class="backtop" href="#beranda" aria-label="Kembali ke atas">↑</a>
+<a class="backtop" href="https://pembahasan-maintenance-odp.vercel.app/#beranda" aria-label="Kembali ke atas">↑</a>
 
+<script>
+(() => {
+  const loader = document.getElementById('page-loader');
+
+  // Loading tampil saat halaman disiapkan, lalu konten masuk dengan animasi.
+  const hideLoader = () => window.setTimeout(() => loader.classList.add('done'), 650);
+  if (document.readyState === 'complete') hideLoader();
+  else window.addEventListener('load', hideLoader, {once:true});
+  window.setTimeout(() => loader.classList.add('done'), 2500);
+
+  const chapters = document.querySelectorAll('.chapter');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.08, rootMargin:'0px 0px -35px 0px'});
+    chapters.forEach(chapter => observer.observe(chapter));
+  } else chapters.forEach(chapter => chapter.classList.add('is-visible'));
+})();
+</script>
 </body></html>
