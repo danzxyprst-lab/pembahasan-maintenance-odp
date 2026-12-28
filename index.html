@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)https://pembahasan-maintenance-odp.vercel.app/ -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a33">
+<title>Materi Maintenance ODP | Jaringan Fiber Optik</title>
+<style>
+:root{
+  --bg:#071426;--panel:#0d2039;--panel2:#102944;--line:rgba(148,190,230,.17);
+  --text:#eaf4ff;--muted:#a8bdd4;--cyan:#35d6e8;--blue:#4c8dff;--green:#61e6b1;
+  --shadow:0 18px 50px rgba(0,0,0,.25);--radius:20px;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123b61 0,transparent 38%),linear-gradient(145deg,#061326,#091a30 55%,#071426);color:var(--text);font:16px/1.7 Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(5,17,33,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
+.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#04182b;font-size:21px;box-shadow:0 7px 24px #35d6e844}
+.top-label{font-size:12px;color:var(--muted);font-weight:600}
+.menu{display:flex;gap:8px;flex-wrap:wrap}
+.menu a{font-size:13px;color:var(--muted);padding:8px 11px;border-radius:10px}
+.menu a:hover{background:#163452;color:var(--cyan)}
+.wrap{max-width:1180px;margin:auto;padding:32px 22px 70px}
+.hero{position:relative;overflow:hidden;padding:48px 44px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(120deg,rgba(16,49,79,.96),rgba(10,30,53,.88));box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #35d6e82b;border-radius:50%;right:-75px;top:-145px;box-shadow:0 0 0 35px #35d6e80a,0 0 0 75px #35d6e807}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:12px 0 16px;max-width:720px}
+.hero p{color:#c1d4e8;max-width:650px;margin:0;font-size:17px}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.tag{border:1px solid #6aa9d34a;background:#0a223c;padding:7px 12px;border-radius:30px;color:#c8e7f7;font-size:12px}
+.hero-art{position:absolute;right:8%;top:50%;transform:translateY(-50%);width:210px;height:160px;opacity:.85}
+.hero-art svg{width:100%;height:100%}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:42px 0 18px}
+.section-head h2{font-size:25px;margin:0}
+.section-head p{color:var(--muted);margin:3px 0 0;font-size:14px}
+.chapter{scroll-margin-top:90px;margin-top:22px;padding:27px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(14,34,58,.94),rgba(10,27,47,.94));box-shadow:var(--shadow)}
+.chapter-title{display:flex;align-items:center;gap:13px;margin-bottom:17px}
+.num{flex:none;width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#1d7993,#2857a2);display:grid;place-items:center;font-weight:800;color:white;font-size:13px}
+h2{font-size:22px;line-height:1.3;margin:0}
+h3{font-size:17px;margin:0 0 8px;color:#dff7ff}
+p{margin:9px 0;color:#d0deed}
+.lead{font-size:17px;color:#e4f2ff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.info-card{padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(19,48,77,.55)}
+.info-card p{font-size:14px;color:var(--muted);margin:5px 0 0}
+.icon{font-size:21px;margin-bottom:8px}
+.list{padding:0;margin:12px 0 0;list-style:none;counter-reset:item}
+.list li{counter-increment:item;position:relative;padding:10px 12px 10px 45px;margin:7px 0;background:#102944;border:1px solid #8ab7db18;border-radius:12px;color:#d8e8f7}
+.list li:before{content:counter(item);position:absolute;left:12px;top:10px;width:23px;height:23px;border-radius:8px;background:#174c70;color:var(--cyan);font-size:12px;font-weight:800;display:grid;place-items:center}
+.subgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.type-card{padding:19px;border-radius:16px;background:linear-gradient(150deg,#112d4b,#0c2038);border:1px solid var(--line)}
+.type-card .kind{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--cyan);font-weight:800}
+.type-card h3{margin:7px 0}
+.type-card p{font-size:14px;color:var(--muted)}
+.type-card ul{padding-left:19px;color:#d5e5f4;font-size:13px}
+.type-card li{margin:6px 0}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tool{padding:18px;border:1px solid var(--line);border-radius:16px;background:#102944}
+.tool .tool-icon{font-size:27px}
+.tool h3{margin:8px 0 5px;font-size:16px}
+.tool p{font-size:13px;color:var(--muted);margin:0}
+.figure{margin-top:11px;padding:8px 10px;border-radius:9px;background:#091b30;color:#8edcea;font-size:12px}
+.steps{display:grid;gap:12px}
+.step{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:17px;border-radius:15px;background:#102944;border:1px solid var(--line)}
+.step-no{width:38px;height:38px;border-radius:12px;background:#174e70;color:var(--cyan);display:grid;place-items:center;font-weight:800}
+.step h3{margin:1px 0 7px}
+.step ul{margin:0;padding-left:19px;color:#c8d9e9;font-size:14px}
+.step li{margin:4px 0}
+.note{margin-top:16px;padding:15px 17px;border-left:3px solid var(--cyan);background:#0b2942;border-radius:0 12px 12px 0;color:#cfe6f4;font-size:14px}
+.safety{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.safety div{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#102944;color:#d7e7f5;font-size:14px}
+.safety strong{color:var(--green);margin-right:8px}
+.footer{text-align:center;padding:32px 10px;color:#829bb5;font-size:12px}
+.backtop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#04182b;display:grid;place-items:center;font-size:21px;font-weight:900;box-shadow:var(--shadow)}
+@media(max-width:850px){.hero-art{right:2%;width:150px;opacity:.35}.subgrid,.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.menu{display:none}}
+@media(max-width:600px){.wrap{padding:18px 14px 50px}.hero{padding:32px 23px}.hero-art{display:none}.grid,.subgrid,.tools,.safety{grid-template-columns:1fr}.chapter{padding:20px}.section-head{margin-top:32px}.top-inner{padding:11px 15px}}
+@media print{body{background:#fff;color:#111}.topbar,.backtop{display:none}.wrap{max-width:none;padding:0}.hero,.chapter,.info-card,.type-card,.tool,.step,.safety div{background:#fff;color:#111;box-shadow:none;border:1px solid #bbb;break-inside:avoid}.hero p,p,.info-card p,.type-card p,.tool p,.step ul,.safety div{color:#333}.tag{color:#333;border-color:#aaa}.chapter{margin-top:12px}.hero{padding:24px}h1,h2,h3{color:#111}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="https://pembahasan-maintenance-odp.vercel.app/#beranda"><span class="logo">⌁</span><span>FIBER<span style="color:var(--cyan)">LINK</span><div class="top-label">Materi jaringan akses optik</div></span></a>
+    <nav class="menu" aria-label="Navigasi materi">
+      <a href="https://pembahasan-maintenance-odp.vercel.app/#pengertian">Pengertian</a><a href="https://pembahasan-maintenance-odp.vercel.app/#fungsi">Fungsi</a><a href="https://pembahasan-maintenance-odp.vercel.app/#maintenance">Maintenance</a><a href="https://pembahasan-maintenance-odp.vercel.app/#jenis">Jenis</a><a href="https://pembahasan-maintenance-odp.vercel.app/#alat">Alat</a><a href="https://pembahasan-maintenance-odp.vercel.app/#prosedur">Prosedur</a><a href="https://pembahasan-maintenance-odp.vercel.app/#keselamatan">K3</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="beranda">
+  <section class="hero">
+    <div class="eyebrow">PEMBAHASAN</div>
+    <h1>Maintenance <span style="color:var(--cyan)">ODP</span><br>Jaringan Fiber Optik</h1>
+    <p>Pengenalan perangkat Optical Distribution Point, fungsi, jenis pemeliharaan, peralatan, prosedur kerja, serta keselamatan teknisi dalam menjaga kualitas jaringan FTTH.</p>
+    <div class="hero-tags"><span class="tag">FTTH Network</span><span class="tag">Optical Distribution Point</span><span class="tag">Preventive · Corrective · Predictive</span></div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 220 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 80H65L95 48H145L175 80H212M65 80L95 112H145L175 80" stroke="#35D6E8" stroke-width="2.5" stroke-linecap="round"></path>
+        <rect x="82" y="30" width="72" height="100" rx="12" stroke="#8BCBFF" stroke-width="2" fill="#0B2942"></rect>
+        <path d="M98 51H138M98 65H138M98 79H138M98 93H138" stroke="#35D6E8" stroke-width="3" stroke-linecap="round"></path>
+        <circle cx="65" cy="80" r="6" fill="#35D6E8"></circle><circle cx="175" cy="80" r="6" fill="#35D6E8"></circle>
+        <circle cx="8" cy="80" r="5" fill="#4C8DFF"></circle><circle cx="212" cy="80" r="5" fill="#4C8DFF"></circle>
+        <circle cx="110" cy="18" r="4" fill="#61E6B1"></circle><path d="M110 18V30" stroke="#61E6B1" stroke-width="2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <div class="section-head"><div><h2>Materi Pembahasan</h2><p>Ringkasan materi maintenance Optical Distribution Point.</p></div></div>
+
+  <section class="chapter" id="pengertian">
+    <div class="chapter-title"><span class="num">1.</span><h2>Pengertian ODP</h2></div>
+    <p class="lead">ODP (Optical Distribution Point) adalah perangkat jaringan fiber optik yang digunakan sebagai titik distribusi kabel optik dari jaringan distribusi menuju pelanggan.</p>
+    <p>ODP biasanya dipasang pada tiang, dinding bangunan, atau lokasi tertentu yang mudah dijangkau oleh teknisi. Di dalam ODP terdapat komponen untuk mengatur dan menghubungkan jalur fiber optik, seperti splitter, adaptor, konektor, dan tempat penyimpanan sambungan kabel.</p>
+    <p>ODP merupakan salah satu bagian penting dalam jaringan FTTH (Fiber To The Home).</p>
+  </section>
+
+  <section class="chapter" id="fungsi">
+    <div class="chapter-title"><span class="num">2.</span><h2>Fungsi ODP</h2></div>
+    <p>Beberapa fungsi utama ODP adalah:</p>
+    <div class="grid">
+      <article class="info-card"><div class="icon">🔀</div><h3>Titik distribusi jaringan</h3><p>Membagi jalur distribusi fiber optik menuju beberapa pelanggan.</p></article>
+      <article class="info-card"><div class="icon">🔌</div><h3>Tempat koneksi kabel</h3><p>Menghubungkan kabel distribusi dengan kabel drop pelanggan.</p></article>
+      <article class="info-card"><div class="icon">📡</div><h3>Tempat splitter</h3><p>Membagi satu jalur sinyal optik menjadi beberapa jalur keluaran.</p></article>
+      <article class="info-card"><div class="icon">🛡️</div><h3>Pelindung koneksi</h3><p>Melindungi sambungan dan komponen fiber optik dari debu, air, serta gangguan lingkungan.</p></article>
+      <article class="info-card"><div class="icon">🧰</div><h3>Mempermudah perawatan</h3><p>Memudahkan teknisi melakukan pemeriksaan dan penanganan gangguan jaringan.</p></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="maintenance">
+    <div class="chapter-title"><span class="num">3.</span><h2>Pengertian Maintenance ODP</h2></div>
+    <p class="lead">Maintenance ODP adalah kegiatan pemeliharaan dan pemeriksaan perangkat Optical Distribution Point yang bertujuan untuk menjaga kondisi fisik dan kualitas jaringan fiber optik agar tetap berfungsi secara optimal.</p>
+    <p>Kegiatan maintenance meliputi pemeriksaan kondisi box ODP, pengecekan kabel, konektor, adaptor, splitter, kebersihan perangkat, serta pemeriksaan kualitas sinyal optik.</p>
+  </section>
+
+  <section class="chapter" id="tujuan">
+    <div class="chapter-title"><span class="num">4.</span><h2>Tujuan Maintenance ODP</h2></div>
+    <p>Tujuan dilakukannya maintenance ODP antara lain:</p>
+    <ol class="list">
+      <li>Menjaga kestabilan jaringan internet pelanggan.</li>
+      <li>Mencegah terjadinya gangguan jaringan.</li>
+      <li>Memastikan konektor dan kabel dalam kondisi baik.</li>
+      <li>Menghindari masuknya air, debu, dan kotoran ke dalam ODP.</li>
+      <li>Memastikan kondisi splitter dan sambungan fiber optik berfungsi dengan baik.</li>
+      <li>Memperpanjang usia penggunaan perangkat.</li>
+      <li>Mempermudah proses identifikasi dan perbaikan gangguan.</li>
+    </ol>
+  </section>
+
+  <section class="chapter" id="jenis">
+    <div class="chapter-title"><span class="num">5.</span><h2>Jenis-Jenis Maintenance ODP</h2></div>
+    <div class="subgrid">
+      <article class="type-card"><div class="kind">1 · Pencegahan</div><h3>Preventive Maintenance</h3><p>Pemeliharaan yang dilakukan secara berkala untuk mencegah terjadinya kerusakan atau gangguan jaringan.</p><strong>Contohnya:</strong><ul><li>Memeriksa kondisi fisik box ODP.</li><li>Memastikan penutup ODP tertutup rapat.</li><li>Memeriksa kondisi kabel dan konektor.</li><li>Memastikan tidak terdapat air atau kotoran di dalam box.</li><li>Memeriksa label dan jalur kabel.</li></ul></article>
+      <article class="type-card"><div class="kind">2 · Perbaikan</div><h3>Corrective Maintenance</h3><p>Kegiatan perbaikan yang dilakukan ketika ditemukan kerusakan atau gangguan pada perangkat ODP.</p><strong>Contohnya:</strong><ul><li>Memperbaiki koneksi yang bermasalah.</li><li>Mengganti komponen yang rusak.</li><li>Menangani kabel fiber optik yang putus.</li><li>Memperbaiki kondisi penutup ODP yang rusak.</li></ul></article>
+      <article class="type-card"><div class="kind">3 · Prediksi</div><h3>Predictive Maintenance</h3><p>Pemeliharaan berdasarkan hasil pemantauan dan pengukuran kondisi jaringan untuk memperkirakan kemungkinan terjadinya gangguan.</p><strong>Contohnya:</strong><ul><li>Memantau perubahan nilai daya optik.</li><li>Menganalisis hasil pengukuran redaman.</li><li>Mengidentifikasi penurunan kualitas jaringan.</li></ul></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="alat">
+    <div class="chapter-title"><span class="num">6.</span><h2>Alat dan Bahan Maintenance ODP</h2></div>
+    <p>Peralatan yang umum digunakan dalam kegiatan maintenance ODP antara lain:</p>
+    <div class="tools">
+      <article class="tool"><div class="tool-icon">📟</div><h3>Optical Fiber Tester (OTT)</h3><p>Perangkat untuk mengecek kualitas, daya sinyal, kontinuitas, dan titik gangguan pada kabel fiber optik.</p><div class="figure">Optical Fiber Tester</div></article>
+      <article class="tool"><div class="tool-icon">🔧</div><h3>Fusion Splicer</h3><p>Menyambungkan dua serat optik menggunakan metode penyambungan fusi.</p><div class="figure">Fusion Splicer</div></article>
+      <article class="tool"><div class="tool-icon">🪜</div><h3>Tangga</h3><p>Membantu menjangkau ODP yang dipasang di tempat tinggi.</p><div class="figure">Tangga</div></article>
+      <article class="tool"><div class="tool-icon">🪛</div><h3>Obeng</h3><p>Membuka dan menutup bagian perangkat sesuai kebutuhan.</p><div class="figure">Obeng</div></article>
+      <article class="tool"><div class="tool-icon">🏷️</div><h3>Label kabel</h3><p>Memberikan identitas pada jalur kabel.</p><div class="figure">Label Kabel</div></article>
+      <article class="tool"><div class="tool-icon">🦺</div><h3>Alat Pelindung Diri (APD)</h3><p>Membantu menjaga keselamatan teknisi selama melakukan pekerjaan.</p><div class="figure">Perlengkapan keselamatan kerja</div></article>
+    </div>
+    <div class="note"><strong>Catatan:</strong> Optical Fiber Tester (OTT) merupakan istilah umum. Sesuaikan nama alat dengan tipe dan fungsi perangkat yang benar-benar digunakan. Pengukuran daya optik dapat dilakukan menggunakan Optical Power Meter.</div>
+  </section>
+
+  <section class="chapter" id="prosedur">
+    <div class="chapter-title"><span class="num">7.</span><h2>Prosedur Maintenance ODP</h2></div>
+    <p>Berikut tahapan umum maintenance ODP:</p>
+    <div class="steps">
+      <article class="step"><div class="step-no">01</div><div><h3>Persiapan</h3><ul><li>Menyiapkan alat dan bahan yang diperlukan.</li><li>Memeriksa kondisi alat kerja.</li><li>Menggunakan alat pelindung diri.</li><li>Memastikan lokasi kerja aman.</li><li>Memeriksa data atau identitas ODP yang akan dilakukan pemeliharaan.</li></ul></div></article>
+      <article class="step"><div class="step-no">02</div><div><h3>Pemeriksaan Kondisi Fisik ODP</h3><ul><li>Memeriksa kondisi box ODP.</li><li>Memastikan penutup dan pengunci berfungsi dengan baik.</li><li>Memeriksa kemungkinan adanya air, debu, atau kotoran.</li><li>Memeriksa kondisi kabel yang masuk dan keluar dari ODP.</li><li>Memeriksa kondisi dudukan dan pengikat perangkat.</li></ul></div></article>
+      <article class="step"><div class="step-no">03</div><div><h3>Pemeriksaan Komponen ODP</h3><ul><li>Memeriksa kondisi splitter.</li><li>Memeriksa adaptor dan konektor.</li><li>Memastikan kabel tersusun dengan rapi.</li><li>Memeriksa kondisi pelindung sambungan.</li><li>Memastikan tidak terdapat kabel yang tertekuk secara berlebihan.</li></ul></div></article>
+      <article class="step"><div class="step-no">04</div><div><h3>Pemeriksaan Kualitas Sinyal</h3><p>Pemeriksaan kualitas sinyal dilakukan menggunakan alat ukur optik seperti Optical Power Meter. Pengukuran bertujuan untuk mengetahui nilai daya optik dan memastikan kualitas sinyal masih berada dalam batas standar jaringan yang digunakan.</p></div></article>
+      <article class="step"><div class="step-no">05</div><div><h3>Pembersihan ODP</h3><ul><li>Membersihkan bagian luar box ODP.</li><li>Membersihkan bagian dalam dari debu dan kotoran.</li><li>Membersihkan konektor menggunakan alat pembersih khusus.</li><li>Memastikan tidak ada benda asing yang tertinggal.</li><li>Pembersihan konektor harus dilakukan menggunakan peralatan khusus dan sesuai prosedur keselamatan fiber optik.</li></ul></div></article>
+      <article class="step"><div class="step-no">06</div><div><h3>Pemeriksaan Akhir</h3><ul><li>Memastikan semua komponen terpasang dengan baik.</li><li>Memastikan kabel tersusun rapi.</li><li>Memastikan box tertutup rapat.</li><li>Memeriksa kembali hasil pengukuran jika diperlukan.</li><li>Mencatat hasil kegiatan maintenance.</li></ul></div></article>
+    </div>
+  </section>
+
+  <section class="chapter" id="keselamatan">
+    <div class="chapter-title"><span class="num">8.</span><h2>Keselamatan Kerja dalam Maintenance ODP</h2></div>
+    <p>Keselamatan kerja merupakan hal penting dalam kegiatan maintenance ODP. Hal-hal yang harus diperhatikan antara lain:</p>
+    <div class="safety">
+      <div><strong>01</strong> Menggunakan APD sesuai kondisi pekerjaan.</div>
+      <div><strong>02</strong> Memastikan tangga dan peralatan kerja dalam kondisi aman.</div>
+      <div><strong>03</strong> Tidak melihat langsung ke ujung kabel atau konektor fiber optik.</div>
+      <div><strong>04</strong> Menghindari kontak langsung dengan serpihan fiber optik.</div>
+      <div><strong>05</strong> Mengumpulkan sisa potongan serat optik pada wadah khusus.</div>
+      <div><strong>06</strong> Memperhatikan kondisi lalu lintas apabila bekerja di pinggir jalan.</div>
+      <div><strong>07</strong> Mengikuti SOP perusahaan atau penyedia layanan jaringan.</div>
+    </div>
+    <div class="note"><strong>Perhatian keselamatan:</strong> Jangan pernah melihat langsung ke ujung serat optik. Pastikan sumber optik dinonaktifkan sesuai prosedur sebelum pemeriksaan konektor, dan gunakan alat inspeksi yang sesuai.</div>
+  </section>
+  <footer class="footer">FIBERLINK · Materi Pembahasan Maintenance ODP · Jaringan Fiber Optik / FTTH</footer>
+</main>
+<a class="backtop" href="https://pembahasan-maintenance-odp.vercel.app/#beranda" aria-label="Kembali ke atas">↑</a>
+
+</body></html>
