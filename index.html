@@ -3,94 +3,111 @@
 <html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a33">
-<title>Materi Maintenance ODP | Jaringan Fiber Optik</title>
+<meta name="theme-color" content="#102b55">
+<meta name="description" content="Materi Maintenance ODP dan jaringan fiber optik - Marva Global Telekomunikasi.">
+<title>Marva Global Telekomunikasi | Maintenance ODP</title>
+
 <style>
 :root{
-  --bg:#071426;--panel:#0d2039;--panel2:#102944;--line:rgba(148,190,230,.17);
-  --text:#eaf4ff;--muted:#a8bdd4;--cyan:#35d6e8;--blue:#4c8dff;--green:#61e6b1;
-  --shadow:0 18px 50px rgba(0,0,0,.25);--radius:20px;
+  --navy:#102b55;
+  --navy-deep:#0b2042;
+  --blue:#174f9b;
+  --red:#d83b27;
+  --orange:#ef7628;
+  --ink:#202b3a;
+  --muted:#687587;
+  --paper:#f4f6f8;
+  --white:#fff;
+  --line:#e1e6ec;
+  --shadow:0 8px 24px rgba(19,42,73,.07);
+  --radius:12px;
 }
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123b61 0,transparent 38%),linear-gradient(145deg,#061326,#091a30 55%,#071426);color:var(--text);font:16px/1.7 Inter,Segoe UI,Arial,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Segoe UI",Arial,sans-serif}
 a{color:inherit;text-decoration:none}
-.topbar{position:sticky;top:0;z-index:10;background:rgba(5,17,33,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.top-inner{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
-.logo{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#04182b;font-size:21px;box-shadow:0 7px 24px #35d6e844}
-.top-label{font-size:12px;color:var(--muted);font-weight:600}
-.menu{display:flex;gap:8px;flex-wrap:wrap}
-.menu a{font-size:13px;color:var(--muted);padding:8px 11px;border-radius:10px}
-.menu a:hover{background:#163452;color:var(--cyan)}
-.wrap{max-width:1180px;margin:auto;padding:32px 22px 70px}
-.hero{position:relative;overflow:hidden;padding:48px 44px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(120deg,rgba(16,49,79,.96),rgba(10,30,53,.88));box-shadow:var(--shadow)}
-.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #35d6e82b;border-radius:50%;right:-75px;top:-145px;box-shadow:0 0 0 35px #35d6e80a,0 0 0 75px #35d6e807}
-.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(32px,5vw,54px);line-height:1.12;margin:12px 0 16px;max-width:720px}
-.hero p{color:#c1d4e8;max-width:650px;margin:0;font-size:17px}
-.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
-.tag{border:1px solid #6aa9d34a;background:#0a223c;padding:7px 12px;border-radius:30px;color:#c8e7f7;font-size:12px}
-.hero-art{position:absolute;right:8%;top:50%;transform:translateY(-50%);width:210px;height:160px;opacity:.85}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.top-inner{max-width:1160px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;min-width:245px;font-weight:750;letter-spacing:.1px;color:var(--navy)}
+.logo{width:58px;height:58px;object-fit:contain;display:block}
+.brand-name{font-size:15px;line-height:1.25;letter-spacing:.25px}
+.top-label{font-size:11px;color:var(--muted);font-weight:500;margin-top:4px;letter-spacing:.15px}
+.menu{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}
+.menu a{font-size:12px;color:#4e5c6d;padding:8px 9px;border-radius:6px;white-space:nowrap}
+.menu a:hover{background:#edf2f8;color:var(--blue)}
+.wrap{max-width:1160px;margin:auto;padding:30px 24px 60px}
+.hero{position:relative;overflow:hidden;padding:52px 48px;border-radius:14px;background:var(--navy);color:white;box-shadow:var(--shadow);border-bottom:5px solid var(--orange)}
+.hero:after{content:"";position:absolute;right:8%;top:0;width:5px;height:100%;background:linear-gradient(var(--red),var(--orange));opacity:.9}
+.eyebrow{color:#f4a16c;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(31px,4.6vw,48px);line-height:1.16;margin:12px 0 16px;max-width:720px;letter-spacing:-.8px}
+.hero h1 span{color:#ff9a55!important}
+.hero p{color:#e0e8f2;max-width:680px;margin:0;font-size:16px}
+.hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}
+.tag{border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.08);padding:6px 11px;border-radius:4px;color:#f2f5f9;font-size:11px}
+.hero-art{position:absolute;right:12%;top:50%;transform:translateY(-50%);width:165px;height:130px;opacity:.17}
 .hero-art svg{width:100%;height:100%}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:42px 0 18px}
-.section-head h2{font-size:25px;margin:0}
-.section-head p{color:var(--muted);margin:3px 0 0;font-size:14px}
-.chapter{scroll-margin-top:90px;margin-top:22px;padding:27px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,rgba(14,34,58,.94),rgba(10,27,47,.94));box-shadow:var(--shadow)}
-.chapter-title{display:flex;align-items:center;gap:13px;margin-bottom:17px}
-.num{flex:none;width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#1d7993,#2857a2);display:grid;place-items:center;font-weight:800;color:white;font-size:13px}
-h2{font-size:22px;line-height:1.3;margin:0}
-h3{font-size:17px;margin:0 0 8px;color:#dff7ff}
-p{margin:9px 0;color:#d0deed}
-.lead{font-size:17px;color:#e4f2ff}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.info-card{padding:18px;border:1px solid var(--line);border-radius:16px;background:rgba(19,48,77,.55)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:38px 0 15px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.section-head h2{font-size:22px;margin:0;color:var(--navy)}
+.section-head p{color:var(--muted);margin:3px 0 0;font-size:13px}
+.chapter{scroll-margin-top:90px;margin-top:18px;padding:26px 28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:var(--shadow)}
+.chapter-title{display:flex;align-items:center;gap:12px;margin-bottom:15px;padding-bottom:12px;border-bottom:1px solid #edf0f3}
+.num{flex:none;width:34px;height:34px;border-radius:7px;background:#edf2f8;display:grid;place-items:center;font-weight:750;color:var(--blue);font-size:13px}
+h2{font-size:21px;line-height:1.3;margin:0;color:var(--navy)}
+h3{font-size:16px;margin:0 0 7px;color:var(--navy)}
+p{margin:9px 0;color:#4b5868}
+.lead{font-size:16px;color:#29394d}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.info-card{padding:17px;border:1px solid var(--line);border-radius:9px;background:#fff;border-left:3px solid var(--blue)}
 .info-card p{font-size:14px;color:var(--muted);margin:5px 0 0}
-.icon{font-size:21px;margin-bottom:8px}
+.icon{font-size:20px;margin-bottom:7px}
 .list{padding:0;margin:12px 0 0;list-style:none;counter-reset:item}
-.list li{counter-increment:item;position:relative;padding:10px 12px 10px 45px;margin:7px 0;background:#102944;border:1px solid #8ab7db18;border-radius:12px;color:#d8e8f7}
-.list li:before{content:counter(item);position:absolute;left:12px;top:10px;width:23px;height:23px;border-radius:8px;background:#174c70;color:var(--cyan);font-size:12px;font-weight:800;display:grid;place-items:center}
-.subgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.type-card{padding:19px;border-radius:16px;background:linear-gradient(150deg,#112d4b,#0c2038);border:1px solid var(--line)}
-.type-card .kind{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--cyan);font-weight:800}
+.list li{counter-increment:item;position:relative;padding:9px 12px 9px 43px;margin:7px 0;background:#f7f9fb;border:1px solid #edf0f3;border-radius:7px;color:#465365}
+.list li:before{content:counter(item);position:absolute;left:11px;top:9px;width:22px;height:22px;border-radius:5px;background:#e7eef8;color:var(--blue);font-size:11px;font-weight:750;display:grid;place-items:center}
+.subgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.type-card{padding:18px;border-radius:9px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--orange)}
+.type-card .kind{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--red);font-weight:750}
 .type-card h3{margin:7px 0}
-.type-card p{font-size:14px;color:var(--muted)}
-.type-card ul{padding-left:19px;color:#d5e5f4;font-size:13px}
-.type-card li{margin:6px 0}
-.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.tool{padding:18px;border:1px solid var(--line);border-radius:16px;background:#102944}
-.tool .tool-icon{font-size:27px}
-.tool h3{margin:8px 0 5px;font-size:16px}
+.type-card p{font-size:13px;color:var(--muted)}
+.type-card ul{padding-left:19px;color:#536174;font-size:13px}
+.type-card li{margin:5px 0}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tool{padding:17px;border:1px solid var(--line);border-radius:9px;background:#fff}
+.tool .tool-icon{font-size:25px}
+.tool h3{margin:8px 0 5px;font-size:15px}
 .tool p{font-size:13px;color:var(--muted);margin:0}
-.figure{margin-top:11px;padding:8px 10px;border-radius:9px;background:#091b30;color:#8edcea;font-size:12px}
-.steps{display:grid;gap:12px}
-.step{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:17px;border-radius:15px;background:#102944;border:1px solid var(--line)}
-.step-no{width:38px;height:38px;border-radius:12px;background:#174e70;color:var(--cyan);display:grid;place-items:center;font-weight:800}
+.figure{margin-top:11px;padding:7px 9px;border-radius:5px;background:#f2f5f8;color:#596a7d;font-size:11px}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:40px 1fr;gap:13px;padding:16px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+.step-no{width:35px;height:35px;border-radius:6px;background:#edf2f8;color:var(--blue);display:grid;place-items:center;font-weight:750;font-size:13px}
 .step h3{margin:1px 0 7px}
-.step ul{margin:0;padding-left:19px;color:#c8d9e9;font-size:14px}
+.step ul{margin:0;padding-left:19px;color:#536174;font-size:14px}
 .step li{margin:4px 0}
-.note{margin-top:16px;padding:15px 17px;border-left:3px solid var(--cyan);background:#0b2942;border-radius:0 12px 12px 0;color:#cfe6f4;font-size:14px}
-.safety{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.safety div{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#102944;color:#d7e7f5;font-size:14px}
-.safety strong{color:var(--green);margin-right:8px}
-.footer{text-align:center;padding:32px 10px;color:#829bb5;font-size:12px}
-.backtop{position:fixed;right:22px;bottom:22px;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#04182b;display:grid;place-items:center;font-size:21px;font-weight:900;box-shadow:var(--shadow)}
-@media(max-width:850px){.hero-art{right:2%;width:150px;opacity:.35}.subgrid,.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.menu{display:none}}
-@media(max-width:600px){.wrap{padding:18px 14px 50px}.hero{padding:32px 23px}.hero-art{display:none}.grid,.subgrid,.tools,.safety{grid-template-columns:1fr}.chapter{padding:20px}.section-head{margin-top:32px}.top-inner{padding:11px 15px}}
+.note{margin-top:15px;padding:14px 16px;border-left:3px solid var(--orange);background:#fff8f2;border-radius:0 7px 7px 0;color:#5d5148;font-size:13px}
+.safety{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.safety div{padding:12px 14px;border:1px solid var(--line);border-radius:7px;background:#fff;color:#4b5868;font-size:13px}
+.safety strong{color:var(--red);margin-right:8px}
+.footer{text-align:center;padding:28px 10px;color:#7a8796;font-size:11px;letter-spacing:.2px}
+.backtop{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border-radius:7px;background:var(--navy);color:white;display:grid;place-items:center;font-size:20px;font-weight:700;box-shadow:var(--shadow)}
+@media(max-width:900px){.top-inner{align-items:flex-start}.menu{max-width:54%;}.hero-art{right:8%;width:125px;opacity:.12}}
+@media(max-width:700px){.top-inner{padding:10px 15px;display:block}.brand{min-width:0}.logo{width:49px;height:49px}.menu{max-width:none;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;margin-top:9px;padding-bottom:3px}.menu a{font-size:11px}.wrap{padding:18px 14px 45px}.hero{padding:34px 24px}.hero:after{right:0;width:4px}.hero-art{display:none}.grid,.subgrid,.tools,.safety{grid-template-columns:1fr}.chapter{padding:19px}.section-head{margin-top:28px}.section-head h2{font-size:20px}}
 @media print{body{background:#fff;color:#111}.topbar,.backtop{display:none}.wrap{max-width:none;padding:0}.hero,.chapter,.info-card,.type-card,.tool,.step,.safety div{background:#fff;color:#111;box-shadow:none;border:1px solid #bbb;break-inside:avoid}.hero p,p,.info-card p,.type-card p,.tool p,.step ul,.safety div{color:#333}.tag{color:#333;border-color:#aaa}.chapter{margin-top:12px}.hero{padding:24px}h1,h2,h3{color:#111}}
 </style>
+
 </head>
 <body>
 <header class="topbar">
   <div class="top-inner">
-    <a class="brand" href="https://pembahasan-maintenance-odp.vercel.app/#beranda"><span class="logo">⌁</span><span>FIBER<span style="color:var(--cyan)">LINK</span><div class="top-label">Materi jaringan akses optik</div></span></a>
+    <a class="brand" href="#beranda" aria-label="Marva Global Telekomunikasi - Beranda">
+      <img class="logo" src="data:image/webp;base64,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" alt="Logo Marva Global Telekomunikasi">
+      <span><span class="brand-name">MARVA GLOBAL<br>TELEKOMUNIKASI</span><div class="top-label">Jaringan Fiber Optik &amp; Layanan Telekomunikasi</div></span>
+    </a>
     <nav class="menu" aria-label="Navigasi materi">
-      <a href="https://pembahasan-maintenance-odp.vercel.app/#pengertian">Pengertian</a><a href="https://pembahasan-maintenance-odp.vercel.app/#fungsi">Fungsi</a><a href="https://pembahasan-maintenance-odp.vercel.app/#maintenance">Maintenance</a><a href="https://pembahasan-maintenance-odp.vercel.app/#jenis">Jenis</a><a href="https://pembahasan-maintenance-odp.vercel.app/#alat">Alat</a><a href="https://pembahasan-maintenance-odp.vercel.app/#prosedur">Prosedur</a><a href="https://pembahasan-maintenance-odp.vercel.app/#keselamatan">K3</a>
+      <a href="#pengertian">Pengertian</a><a href="#fungsi">Fungsi</a><a href="#maintenance">Maintenance</a><a href="#jenis">Jenis</a><a href="#alat">Alat</a><a href="#prosedur">Prosedur</a><a href="#keselamatan">K3</a>
     </nav>
   </div>
 </header>
 <main class="wrap" id="beranda">
   <section class="hero">
-    <div class="eyebrow">PEMBAHASAN</div>
+    <div class="eyebrow">MARVA GLOBAL TELEKOMUNIKASI &nbsp; / &nbsp; MATERI TEKNIS</div>
     <h1>Maintenance <span style="color:var(--cyan)">ODP</span><br>Jaringan Fiber Optik</h1>
     <p>Pengenalan perangkat Optical Distribution Point, fungsi, jenis pemeliharaan, peralatan, prosedur kerja, serta keselamatan teknisi dalam menjaga kualitas jaringan FTTH.</p>
     <div class="hero-tags"><span class="tag">FTTH Network</span><span class="tag">Optical Distribution Point</span><span class="tag">Preventive · Corrective · Predictive</span></div>
@@ -197,8 +214,8 @@ p{margin:9px 0;color:#d0deed}
     </div>
     <div class="note"><strong>Perhatian keselamatan:</strong> Jangan pernah melihat langsung ke ujung serat optik. Pastikan sumber optik dinonaktifkan sesuai prosedur sebelum pemeriksaan konektor, dan gunakan alat inspeksi yang sesuai.</div>
   </section>
-  <footer class="footer">FIBERLINK · Materi Pembahasan Maintenance ODP · Jaringan Fiber Optik / FTTH</footer>
+  <footer class="footer">MARVA GLOBAL TELEKOMUNIKASI · Materi Maintenance ODP · Jaringan Fiber Optik / FTTH</footer>
 </main>
-<a class="backtop" href="https://pembahasan-maintenance-odp.vercel.app/#beranda" aria-label="Kembali ke atas">↑</a>
+<a class="backtop" href="#beranda" aria-label="Kembali ke atas">↑</a>
 
 </body></html>
